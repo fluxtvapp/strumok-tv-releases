@@ -1,0 +1,8 @@
+{
+  "versionCode": 100,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.0/strumok-1.0.apk",
+  "sha256": "552a965162c8553e36c6c2337cfcf9d7dba15c002cb0d0875700592739dea161",
+  "changelog": "Перша версія Strumok: натисніть «Дивитися» — і одразу грає найкраще доступне відео; озвучку та якість можна змінити просто в плеєрі.",
+  "minSupported": 1
+}
