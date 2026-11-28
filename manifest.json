@@ -1,8 +1,8 @@
 {
-  "versionCode": 101,
-  "versionName": "1.01",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.01/strumok-1.01.apk",
-  "sha256": "f2da9a1a34e07fa4a88ba7d097ee8f845d8906e70f810e5170dd0f5efcf52355",
+  "versionCode": 102,
+  "versionName": "1.02",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.02/strumok-1.02.apk",
+  "sha256": "5bce88feddb9b1a438fe9d514ff6bf76cb29a6468c832b90a818356ec58bf45a",
   "changelog": "First public version.",
   "minSupported": 1
 }
