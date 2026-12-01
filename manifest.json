@@ -1,8 +1,8 @@
 {
-  "versionCode": 103,
-  "versionName": "1.03",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.03/strumok-1.03.apk",
-  "sha256": "6e54d8a3d4a6d5c1f3c89c421535f7d50e71cda83036d1784333809e0312da07",
-  "changelog": "Quality no longer fluctuates: it defaults to the best resolution your TV can handle (including 4K).",
+  "versionCode": 104,
+  "versionName": "1.04",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.04/strumok-1.04.apk",
+  "sha256": "582a90d64c02fe1e7b10c7b15966dc0593107379d08b91a1a57c430036fc2d97",
+  "changelog": "Trakt sync and better video code.",
   "minSupported": 1
 }
