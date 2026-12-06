@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "1.05",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.05/strumok-1.05.apk",
-  "sha256": "92c000a18cd698a8ec655d27e9b2310765c3070db5cc7b0789be4ad67f786cb3",
-  "changelog": "Updated video playback selection rules.",
+  "versionCode": 106,
+  "versionName": "1.06",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.06/strumok-1.06.apk",
+  "sha256": "f574cae61e8b67fc859d6b20549a337f36826dd101e769ab3b9454d65c1f7d52",
+  "changelog": "Video hotfix",
   "minSupported": 1
 }
