@@ -1,8 +1,8 @@
 {
-  "versionCode": 106,
-  "versionName": "1.06",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.06/strumok-1.06.apk",
-  "sha256": "f574cae61e8b67fc859d6b20549a337f36826dd101e769ab3b9454d65c1f7d52",
-  "changelog": "Video hotfix",
+  "versionCode": 107,
+  "versionName": "1.07",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.07/strumok-1.07.apk",
+  "sha256": "27ae3a1f78229d46fa0990d81f6a52c543fbc465aaf7f7b4230d4a7e1138875d",
+  "changelog": "New 4K sources with dubs, smooth dub switching in 4K, filter by several countries.",
   "minSupported": 1
 }
