@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "1.08",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.08/strumok-1.08.apk",
-  "sha256": "2d418a7ba2223dcf58f0c4e973991b0dc50e5d3ce4ca838ea5ce2aa466501861",
-  "changelog": "4K with dubs is back: fixed a source that stopped responding, and 4K no longer drops to 1080p by mistake.",
+  "versionCode": 109,
+  "versionName": "1.09",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.09/strumok-1.09.apk",
+  "sha256": "6ce8019908dc749a665be84b38e8ef149dafe35da24fe17557ae81eb060b714f",
+  "changelog": "More 4K and dubs, seeking no longer switches you to another copy of the video, and playback recovers faster when a server hangs.",
   "minSupported": 1
 }
