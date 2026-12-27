@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "1.09",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.09/strumok-1.09.apk",
-  "sha256": "6ce8019908dc749a665be84b38e8ef149dafe35da24fe17557ae81eb060b714f",
-  "changelog": "More 4K and dubs, seeking no longer switches you to another copy of the video, and playback recovers faster when a server hangs.",
+  "versionCode": 110,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.10/strumok-1.10.apk",
+  "sha256": "5423cfc1f172e989a79c0ab1bd8469a6e7351d80c2280ca598457eebce7bcf59",
+  "changelog": "A refreshed look, smoother scrolling, HD trailers in your language, a franchise row, and new player settings: sleep timer, night sound, subtitle and audio sync, playback speed.",
   "minSupported": 1
 }
