@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.10/strumok-1.10.apk",
-  "sha256": "5423cfc1f172e989a79c0ab1bd8469a6e7351d80c2280ca598457eebce7bcf59",
-  "changelog": "A refreshed look, smoother scrolling, HD trailers in your language, a franchise row, and new player settings: sleep timer, night sound, subtitle and audio sync, playback speed.",
+  "versionCode": 111,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.11/strumok-1.11.apk",
+  "sha256": "98a47596d8cca0e407acaec32575eadc95194cbf4b4d39e4cca48015b1b51f21",
+  "changelog": "Improved video selection algorithm for better picture quality.",
   "minSupported": 1
 }
