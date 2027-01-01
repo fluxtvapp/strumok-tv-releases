@@ -4,5 +4,8 @@
   "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.11/strumok-1.11.apk",
   "sha256": "98a47596d8cca0e407acaec32575eadc95194cbf4b4d39e4cca48015b1b51f21",
   "changelog": "Improved video selection algorithm for better picture quality.",
-  "minSupported": 1
+  "minSupported": 1,
+  "hosts": {
+    "collaps": "collaps://off"
+  }
 }
