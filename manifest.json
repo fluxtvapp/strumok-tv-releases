@@ -1,9 +1,9 @@
 {
-  "versionCode": 111,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.11/strumok-1.11.apk",
-  "sha256": "98a47596d8cca0e407acaec32575eadc95194cbf4b4d39e4cca48015b1b51f21",
-  "changelog": "Improved video selection algorithm for better picture quality.",
+  "versionCode": 112,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/fluxtvapp/strumok-tv-releases/releases/download/1.12/strumok-1.12.apk",
+  "sha256": "88b3f68bc3214e4266ed6fc19fe5756a21c49c0496953ded834a3742377c4913",
+  "changelog": "More movies and shows in 4K. Franchises and top lists now stay fresh without app updates. Faster recovery when a video server stops responding.",
   "minSupported": 1,
   "hosts": {
     "collaps": "collaps://off"
